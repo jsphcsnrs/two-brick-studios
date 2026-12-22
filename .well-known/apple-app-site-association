@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3T6T4ATX7C.com.twobrickstudios.illuminebible"],
+        "components": [
+          { "/": "/illumine/auth/*" }
+        ]
+      }
+    ]
+  }
+}
