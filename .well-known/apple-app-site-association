@@ -2,9 +2,14 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["3T6T4ATX7C.com.twobrickstudios.illuminebible"],
+        "appIDs": [
+          "3T6T4ATX7C.com.twobrickstudios.illuminebible",
+          "3T6T4ATX7C.com.twobrickstudios.illuminebible.dev"
+        ],
         "components": [
-          { "/": "/illumine/auth/*" }
+          {
+            "/": "/illumine/auth/*"
+          }
         ]
       }
     ]
